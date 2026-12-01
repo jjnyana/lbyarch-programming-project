@@ -5,7 +5,7 @@
 | --- | --- |
 | asmmain.asm | imgCvtGrayIntToDouble(), which converts each pixel using scalar SIMD |
 | cmain.c | 	Sets up the input, allocates memory, calls the assembly function, prints the output, checks correctness and times the function |
-<br>
+
 *The assembly function processes one pixel at a time: ```movzx``` loads the byte, ```cvtsi2sd``` converts it to a double, ```divsd``` divides it by 255.0 and ```movsd``` stores the result. It uses the xmm0 register.*
 <br>
 <br>
