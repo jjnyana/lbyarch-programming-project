@@ -32,7 +32,7 @@
 Google Drive Link:
 (https://drive.google.com/file/d/10LJ8WOo3iJUPN-5jG1FnVX4KSfv39wNI/view?usp=sharing)
 
-**Video Demo** <br>
+**Members** <br>
 Varela, Maxine <br>
 Yana, Jeon <br>
 S30B
